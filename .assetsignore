@@ -1,0 +1,11 @@
+_worker.js
+worker.js
+wrangler.jsonc
+server.py
+schema.sql
+portfolio.db
+jattarin-web.zip
+README.md
+dist
+functions
+.assetsignore

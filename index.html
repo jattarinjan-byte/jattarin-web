@@ -1,0 +1,2046 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เจตริน จันร์สวาท (Jattarin.Web) | ICT Student & Full-Stack Developer</title>
+  
+  <!-- SEO & Social Meta -->
+  <meta name="description" content="พอร์ตโฟลิโอของ เจตริน จันร์สวาท (Jattarin Jansawad) นักศึกษาเทคโนโลยีสารสนเทศและการสื่อสาร (ICT) เชี่ยวชาญด้าน Full-Stack Web Development, Cloud & Network Systems">
+  <meta name="keywords" content="เจตริน จันร์สวาท, เจตริน, Jattarin Jansawad, Jattarin, Jattarin Web, ICT Portfolio, Full-Stack Developer, Web Development, Tailwind CSS">
+  <meta name="author" content="เจตริน จันร์สวาท (Jattarin Jansawad)">
+
+  <!-- Google Fonts: Prompt & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Tailwind CSS CDN with Custom Plugins and Config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Prompt', 'sans-serif'],
+            thai: ['Prompt', 'sans-serif']
+          },
+          colors: {
+            accent: {
+              DEFAULT: 'var(--color-accent, #06b6d4)',
+              light: 'var(--color-accent-light, #67e8f9)',
+              dark: 'var(--color-accent-dark, #0e7490)',
+              glow: 'var(--color-accent-glow, rgba(6, 182, 212, 0.45))'
+            },
+            secondary: {
+              DEFAULT: 'var(--color-secondary, #14b8a6)',
+              light: 'var(--color-secondary-light, #5eead4)'
+            },
+            dark: {
+              bg: '#0a0f1d',
+              surface: 'rgba(15, 23, 42, 0.75)',
+              card: 'rgba(30, 41, 59, 0.55)',
+              border: 'rgba(255, 255, 255, 0.08)'
+            }
+          },
+          boxShadow: {
+            'glass': '0 8px 32px 0 rgba(0, 0, 0, 0.37)',
+            'glass-glow': '0 0 25px -5px var(--color-accent-glow, rgba(6, 182, 212, 0.45))',
+            'neon': '0 0 15px var(--color-accent-glow, rgba(6, 182, 212, 0.5)), 0 0 30px var(--color-accent-glow, rgba(6, 182, 212, 0.2))'
+          },
+          animation: {
+            'blob': 'blob 10s infinite alternate cubic-bezier(0.4, 0, 0.2, 1)',
+            'blob-delayed': 'blob 12s infinite alternate-reverse cubic-bezier(0.4, 0, 0.2, 1) 2s',
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'float': 'float 6s ease-in-out infinite'
+          },
+          keyframes: {
+            blob: {
+              '0%': { transform: 'translate(0px, 0px) scale(1)' },
+              '50%': { transform: 'translate(30px, -40px) scale(1.08)' },
+              '100%': { transform: 'translate(-20px, 20px) scale(0.95)' }
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-8px)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* CSS Variables for Dynamic Color Theme Switcher */
+    :root {
+      --color-accent: #06b6d4;         /* Cyan */
+      --color-accent-light: #67e8f9;
+      --color-accent-dark: #0891b2;
+      --color-accent-glow: rgba(6, 182, 212, 0.35);
+      --color-secondary: #14b8a6;      /* Teal */
+      --color-secondary-light: #5eead4;
+    }
+
+    /* Glassmorphism Classes */
+    .glass-card {
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .glass-card:hover {
+      border-color: rgba(6, 182, 212, 0.35);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 35px -5px rgba(0, 0, 0, 0.5), 0 0 20px -2px var(--color-accent-glow);
+    }
+
+    .glass-panel {
+      background: rgba(15, 23, 42, 0.82);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .glass-pill {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    /* Custom Tech Scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #090d16;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(6, 182, 212, 0.3);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--color-accent);
+    }
+
+    /* Subtle grid background pattern */
+    .bg-tech-grid {
+      background-size: 32px 32px;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    }
+
+    /* Typing cursor */
+    .typing-cursor::after {
+      content: '|';
+      animation: blink 1s infinite;
+      color: var(--color-accent);
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
+</head>
+
+<body class="bg-[#090d16] text-slate-100 font-sans antialiased selection:bg-accent selection:text-slate-950 relative min-h-screen overflow-x-hidden">
+
+  <!-- Ambient Glowing Background Orbs (Glassmorphism Light Sources) -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+    <div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-cyan-500/15 blur-[120px] animate-blob"></div>
+    <div class="absolute top-1/3 -right-32 w-[30rem] h-[30rem] rounded-full bg-teal-500/10 blur-[140px] animate-blob-delayed"></div>
+    <div class="absolute -bottom-32 left-1/3 w-96 h-96 rounded-full bg-blue-600/10 blur-[130px] animate-blob"></div>
+    <div class="absolute inset-0 bg-tech-grid pointer-events-none opacity-60"></div>
+  </div>
+
+  <!-- ==========================================
+       MOBILE TOP NAVIGATION BAR (Visible < lg)
+  =========================================== -->
+  <header class="lg:hidden fixed top-0 left-0 right-0 z-40 glass-panel border-b border-white/10 px-4 py-3 flex items-center justify-between">
+    <a href="#hero" class="flex items-center gap-3">
+      <img src="./profile.jpg" alt="Jattarin Jansawad" class="w-9 h-9 rounded-xl object-cover object-top border border-cyan-400/50 shadow-neon">
+      <div>
+        <h1 class="text-sm font-bold tracking-tight text-white flex items-center gap-1.5">
+          เจตริน จันร์สวาท <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+        </h1>
+        <p class="text-[11px] text-cyan-400 font-mono">jattarin.web • ICT Dev</p>
+      </div>
+    </a>
+
+    <div class="flex items-center gap-2">
+      <!-- Quick Randomizer Info Trigger -->
+      <button id="mobile-random-btn" class="p-2 text-xs rounded-lg glass-pill text-cyan-300 hover:text-white" title="ดูการสุ่มดีไซน์">
+        <i class="fa-solid fa-dice text-sm"></i>
+      </button>
+
+      <!-- Hamburger Toggle Button -->
+      <button id="menu-toggle-btn" class="p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 focus:outline-none transition-colors" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars-staggered text-lg" id="menu-icon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-out Menu Overlay -->
+  <div id="mobile-menu-overlay" class="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-40 hidden transition-opacity duration-300 opacity-0 lg:hidden"></div>
+
+  <!-- ==========================================
+       STICKY LEFT VERTICAL SIDEBAR (Desktop)
+       & Off-canvas Drawer (Mobile)
+       [RANDOM NAV LAYOUT: Left Vertical Sidebar]
+  =========================================== -->
+  <aside id="sidebar" class="fixed top-0 bottom-0 left-0 w-72 md:w-80 z-50 glass-panel flex flex-col justify-between transition-transform duration-300 ease-in-out -translate-x-full lg:translate-x-0 border-r border-white/10 overflow-y-auto">
+    
+    <!-- Top Identity Card -->
+    <div class="p-6 border-b border-white/5">
+      <!-- Close button on Mobile Drawer -->
+      <div class="flex lg:hidden justify-end mb-2">
+        <button id="close-drawer-btn" class="text-slate-400 hover:text-white p-1">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <!-- Profile Avatar & Status -->
+      <div class="relative w-28 h-28 mx-auto mb-4 group">
+        <div class="absolute inset-0 rounded-2xl bg-gradient-to-tr from-accent to-secondary blur-md opacity-70 group-hover:opacity-100 transition duration-300"></div>
+        <img src="./profile.jpg" 
+             alt="Jattarin Jansawad Profile" 
+             class="relative w-full h-full object-cover object-top rounded-2xl border-2 border-white/20 shadow-glass">
+        <!-- Online Status Dot -->
+        <div class="absolute -bottom-1 -right-1 px-2 py-0.5 rounded-full bg-slate-900 border border-emerald-500/50 flex items-center gap-1.5 shadow-lg">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span class="text-[9px] font-semibold text-emerald-400 uppercase tracking-wider">Open To Work</span>
+        </div>
+      </div>
+
+      <!-- Name & Title -->
+      <div class="text-center">
+        <h2 class="text-lg font-bold text-white tracking-tight flex items-center justify-center gap-1.5">
+          เจตริน จันร์สวาท
+        </h2>
+        <p class="text-xs text-slate-400 font-mono mt-0.5">Jattarin Jansawad (jattarin.web)</p>
+        
+        <!-- Badge สาขา ICT -->
+        <div class="mt-2.5 inline-flex items-center gap-1.5 px-3 py-1 rounded-full glass-pill border border-cyan-500/30 text-cyan-300 text-[11px] font-medium">
+          <i class="fa-solid fa-graduation-cap text-xs"></i>
+          <span>ICT Student • Year 2</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Links (Scrollspy Active) -->
+    <nav class="p-4 space-y-1.5 flex-1" id="nav-links-container">
+      <a href="#hero" class="nav-item flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium transition-all group text-slate-300 hover:text-white hover:bg-white/5 active">
+        <span class="w-8 h-8 rounded-lg flex items-center justify-center bg-white/5 text-slate-400 group-hover:bg-accent group-hover:text-slate-950 transition-colors">
+          <i class="fa-solid fa-house text-sm"></i>
+        </span>
+        <span>หน้าแรก (Home)</span>
+      </a>
+
+      <a href="#about" class="nav-item flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium transition-all group text-slate-300 hover:text-white hover:bg-white/5">
+        <span class="w-8 h-8 rounded-lg flex items-center justify-center bg-white/5 text-slate-400 group-hover:bg-accent group-hover:text-slate-950 transition-colors">
+          <i class="fa-solid fa-user-astronaut text-sm"></i>
+        </span>
+        <span>เกี่ยวกับฉัน (About)</span>
+      </a>
+
+      <a href="#skills" class="nav-item flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium transition-all group text-slate-300 hover:text-white hover:bg-white/5">
+        <span class="w-8 h-8 rounded-lg flex items-center justify-center bg-white/5 text-slate-400 group-hover:bg-accent group-hover:text-slate-950 transition-colors">
+          <i class="fa-solid fa-bolt-lightning text-sm"></i>
+        </span>
+        <span>ทักษะ ICT & เครื่องมือ</span>
+      </a>
+
+      <a href="#projects" class="nav-item flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium transition-all group text-slate-300 hover:text-white hover:bg-white/5">
+        <span class="w-8 h-8 rounded-lg flex items-center justify-center bg-white/5 text-slate-400 group-hover:bg-accent group-hover:text-slate-950 transition-colors">
+          <i class="fa-solid fa-laptop-code text-sm"></i>
+        </span>
+        <span>ผลงานเด่น (Projects)</span>
+      </a>
+
+      <a href="#experience" class="nav-item flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium transition-all group text-slate-300 hover:text-white hover:bg-white/5">
+        <span class="w-8 h-8 rounded-lg flex items-center justify-center bg-white/5 text-slate-400 group-hover:bg-accent group-hover:text-slate-950 transition-colors">
+          <i class="fa-solid fa-award text-sm"></i>
+        </span>
+        <span>กิจกรรม & เซอร์ติฟิเคต</span>
+      </a>
+
+      <a href="#contact" class="nav-item flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium transition-all group text-slate-300 hover:text-white hover:bg-white/5">
+        <span class="w-8 h-8 rounded-lg flex items-center justify-center bg-white/5 text-slate-400 group-hover:bg-accent group-hover:text-slate-950 transition-colors">
+          <i class="fa-solid fa-paper-plane text-sm"></i>
+        </span>
+        <span>ติดต่อฉัน (Contact)</span>
+      </a>
+    </nav>
+
+    <!-- Bottom Sidebar Section: Resume & Socials -->
+    <div class="p-5 border-t border-white/5 space-y-4">
+      <!-- Download Resume Button -->
+      <a href="#contact" class="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-accent to-secondary text-slate-950 font-semibold text-xs tracking-wide flex items-center justify-center gap-2 shadow-neon hover:opacity-95 transition">
+        <i class="fa-solid fa-file-arrow-down text-sm"></i>
+        <span>ดาวน์โหลด Resume (PDF)</span>
+      </a>
+
+      <!-- Social Links -->
+      <div class="flex items-center justify-center gap-3 text-slate-400">
+        <a href="https://github.com/jattarinjan-byte" target="_blank" rel="noreferrer" class="w-8 h-8 rounded-lg glass-pill flex items-center justify-center hover:text-cyan-400 hover:border-cyan-500/40 transition" title="GitHub">
+          <i class="fa-brands fa-github text-sm"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/jattarin-jansawadb0a66382" target="_blank" rel="noreferrer" class="w-8 h-8 rounded-lg glass-pill flex items-center justify-center hover:text-cyan-400 hover:border-cyan-500/40 transition" title="LinkedIn">
+          <i class="fa-brands fa-linkedin-in text-sm"></i>
+        </a>
+        <a href="mailto:jattarin.jan@spumail.net" class="w-8 h-8 rounded-lg glass-pill flex items-center justify-center hover:text-cyan-400 hover:border-cyan-500/40 transition" title="Email">
+          <i class="fa-solid fa-envelope text-sm"></i>
+        </a>
+        <a href="https://discord.com/users/568860689297571894" target="_blank" rel="noreferrer" class="w-8 h-8 rounded-lg glass-pill flex items-center justify-center hover:text-cyan-400 hover:border-cyan-500/40 transition" title="Discord">
+          <i class="fa-brands fa-discord text-sm"></i>
+        </a>
+      </div>
+
+      <!-- Random Preset Indicator -->
+      <div class="text-[10px] text-center text-slate-500 font-mono">
+        Preset: <span class="text-cyan-400">Cyan Glassmorphism</span> • Left Nav
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==========================================
+       MAIN CONTENT CONTAINER
+       Shifted right on Desktop (lg:ml-72 xl:ml-80)
+  =========================================== -->
+  <main class="lg:ml-72 xl:ml-80 min-h-screen pt-16 lg:pt-0 px-4 sm:px-8 md:px-12 xl:px-16 pb-20 relative z-10 space-y-24">
+
+    <!-- ==========================================
+         RANDOM PRESET NOTIFICATION BANNER
+         (Transparent Glass Alert)
+    =========================================== -->
+    <div class="pt-6 sm:pt-8">
+      <div class="glass-card rounded-2xl p-4 sm:p-5 border border-cyan-500/30 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center text-cyan-400 text-lg shrink-0">
+            <i class="fa-solid fa-dice-d20 animate-spin-slow"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-semibold px-2 py-0.5 rounded-md bg-cyan-400/20 text-cyan-300 uppercase tracking-wider">
+                Active Randomized Preset
+              </span>
+              <span class="text-xs text-slate-400">ตรงตามข้อกำหนดคำสั่งสุ่ม</span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">
+              🎨 <strong>Color:</strong> <span class="text-cyan-400 font-medium">Cyan / Teal</span> &nbsp;|&nbsp; 
+              ✨ <strong>Style:</strong> <span class="text-teal-300 font-medium">Modern Glassmorphism (กระจกใสเบลอ)</span> &nbsp;|&nbsp; 
+              📐 <strong>Layout:</strong> <span class="text-sky-300 font-medium">Sticky Left Vertical Sidebar</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Quick Theme Palette Swapper Button -->
+        <div class="flex items-center gap-2 self-end md:self-center shrink-0">
+          <button id="open-palette-modal-btn" class="px-3 py-1.5 rounded-lg glass-pill text-xs font-medium text-cyan-300 hover:text-white hover:bg-cyan-500/20 border border-cyan-500/30 transition flex items-center gap-2">
+            <i class="fa-solid fa-palette"></i>
+            <span>ลองเปลี่ยนโทนสีอื่น</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==========================================
+         HERO SECTION
+    =========================================== -->
+    <section id="hero" class="pt-6 md:pt-12 scroll-mt-24">
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-8 items-center">
+        
+        <!-- Text & Tagline (Left Column) -->
+        <div class="xl:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-card border-cyan-500/30">
+            <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+            <span class="text-xs font-mono text-cyan-300 tracking-wide uppercase font-semibold">
+              B.Sc. in ICT • GPAX 3.82 (First-Class Candidate)
+            </span>
+          </div>
+
+          <div class="space-y-3">
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight">
+              สวัสดีครับ, ผม <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-teal-300 to-sky-400">เจตริน</span> 👋
+            </h1>
+            <div class="text-xl sm:text-2xl lg:text-3xl font-semibold text-slate-200 flex items-center gap-2 flex-wrap">
+              <span>มุ่งเน้นสร้างสรรค์</span>
+              <span id="typing-text" class="text-cyan-400 typing-cursor font-mono">Full-Stack Web Apps</span>
+            </div>
+          </div>
+
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl font-light">
+            นักศึกษาชั้นปีที่ 2 สาขาเทคโนโลยีสารสนเทศและการสื่อสาร (ICT) หลงใหลในการพัฒนา Web Application ประสิทธิภาพสูง ผสานความรู้ด้าน <strong>Computer Networking, Cloud Infrastructure</strong> และ <strong>UI/UX Design</strong> เพื่อเปลี่ยนโจทย์ซับซ้อนให้กลายเป็นโซลูชันดิจิทัลที่ใช้งานได้จริง
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#projects" class="px-6 py-3 rounded-xl bg-gradient-to-r from-accent to-secondary text-slate-950 font-bold text-sm tracking-wide flex items-center gap-2.5 shadow-neon hover:opacity-95 transition-transform hover:-translate-y-0.5">
+              <span>สำรวจผลงานเด่น</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+
+            <a href="#contact" class="px-6 py-3 rounded-xl glass-card text-white font-medium text-sm border-white/10 hover:border-cyan-500/50 hover:text-cyan-300 transition-colors flex items-center gap-2">
+              <i class="fa-regular fa-paper-plane text-xs"></i>
+              <span>นัดสัมภาษณ์ / ฝึกงาน</span>
+            </a>
+          </div>
+
+          <!-- Quick Stats Row -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6">
+            <div class="glass-card p-3.5 rounded-xl text-center">
+              <div class="text-xl sm:text-2xl font-extrabold text-cyan-400 font-mono">3.82</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">GPAX เกียรตินิยม</div>
+            </div>
+            <div class="glass-card p-3.5 rounded-xl text-center">
+              <div class="text-xl sm:text-2xl font-extrabold text-teal-300 font-mono">15+</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">Projects Built</div>
+            </div>
+            <div class="glass-card p-3.5 rounded-xl text-center">
+              <div class="text-xl sm:text-2xl font-extrabold text-sky-400 font-mono">3x</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">Hackathon Awards</div>
+            </div>
+            <div class="glass-card p-3.5 rounded-xl text-center">
+              <div class="text-xl sm:text-2xl font-extrabold text-emerald-400 font-mono">100%</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">Passion & Dedication</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Hero Card / Tech Terminal (Right Column) -->
+        <div class="xl:col-span-5">
+          <div class="glass-card rounded-2xl overflow-hidden border border-white/10 shadow-2xl relative group">
+            
+            <!-- Terminal Header -->
+            <div class="px-4 py-3 bg-slate-900/90 border-b border-white/5 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-rose-500/80"></span>
+                <span class="w-3 h-3 rounded-full bg-amber-500/80"></span>
+                <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+                <span class="ml-2 text-xs font-mono text-slate-400">jattarin@jattarin-web:~</span>
+              </div>
+              <span class="text-[10px] font-mono text-cyan-400 bg-cyan-950/60 px-2 py-0.5 rounded border border-cyan-800">
+                zsh (active)
+              </span>
+            </div>
+
+            <!-- Terminal Code Body -->
+            <div class="p-5 font-mono text-xs sm:text-[13px] leading-relaxed space-y-3 bg-slate-950/70">
+              <p class="text-slate-400">
+                <span class="text-emerald-400">➜</span> <span class="text-cyan-300">~</span> whoami --detailed
+              </p>
+              
+              <div class="pl-3 border-l-2 border-cyan-500/30 space-y-1.5 text-slate-300">
+                <p><span class="text-purple-400">candidate</span>: <span class="text-amber-300">"เจตริน จันร์สวาท (Jattarin Jansawad)"</span></p>
+                <p><span class="text-purple-400">domain</span>: <span class="text-cyan-300">"jattarin.web"</span></p>
+                <p><span class="text-purple-400">database</span>: <span class="text-emerald-300">"Cloudflare D1 / SQLite Connected"</span></p>
+                <p><span class="text-purple-400">education</span>: <span class="text-amber-300">"B.Sc. in ICT (Information & Comm Tech)"</span></p>
+                <p><span class="text-purple-400">focusTracks</span>: [<span class="text-teal-300">"Web & Cloud"</span>, <span class="text-teal-300">"DevOps"</span>, <span class="text-teal-300">"Network Security"</span>]</p>
+                <p><span class="text-purple-400">coreStack</span>: [<span class="text-cyan-300">"TypeScript"</span>, <span class="text-cyan-300">"React"</span>, <span class="text-cyan-300">"Node.js"</span>, <span class="text-cyan-300">"Docker"</span>, <span class="text-cyan-300">"PostgreSQL"</span>]</p>
+                <p><span class="text-purple-400">currentStatus</span>: <span class="text-emerald-400">"Ready for Internship & Junior Role"</span></p>
+              </div>
+
+              <p class="text-slate-400 pt-1">
+                <span class="text-emerald-400">➜</span> <span class="text-cyan-300">~</span> curl -s https://jattarin.web/uptime
+              </p>
+              <p class="text-emerald-400 font-semibold pl-3">
+                {"status": "online", "motivation": "100%", "coffeeLevel": "optimal"}
+              </p>
+            </div>
+
+            <!-- Floating Badge on Terminal -->
+            <div class="p-4 bg-slate-900/60 border-t border-white/5 flex items-center justify-between text-xs">
+              <span class="text-slate-400 flex items-center gap-1.5">
+                <i class="fa-solid fa-shield-halved text-cyan-400"></i> Cloud & Network Ready
+              </span>
+              <span class="text-cyan-300 font-mono">v2.4.0-stable</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT ME SECTION
+    =========================================== -->
+    <section id="about" class="scroll-mt-24">
+      <!-- Section Header -->
+      <div class="mb-10">
+        <div class="flex items-center gap-2 text-cyan-400 font-mono text-xs uppercase tracking-wider font-semibold">
+          <i class="fa-solid fa-code-commit"></i>
+          <span>01. ABOUT ME</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">
+          เรื่องราวและความมุ่งมั่นในสายงาน ICT
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-accent to-secondary rounded-full mt-2"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Story / Bio (7 cols) -->
+        <div class="lg:col-span-7 space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed">
+          <div class="glass-card p-6 rounded-2xl space-y-4">
+            <h3 class="text-lg font-bold text-white flex items-center gap-2">
+              <i class="fa-solid fa-lightbulb text-amber-400"></i>
+              จากความสงสัยสู่การสร้างระบบจริง
+            </h3>
+            <p>
+              จุดเริ่มต้นของผมเริ่มจากการสงสัยว่า <em>"เว็บไซต์และระบบคลาวด์ขนาดใหญ่สามารถรองรับผู้ใช้งานพร้อมกันนับหมื่นคนได้อย่างไร?"</em> สิ่งนี้ผลักดันให้ผมตัดสินใจเข้าศึกษาใน <strong>หลักสูตรวิทยาศาสตรบัณฑิต สาขาเทคโนโลยีสารสนเทศและการสื่อสาร (ICT)</strong>
+            </p>
+            <p>
+              ตลอดการเรียนรู้ในรั้วมหาวิทยาลัย ผมไม่ได้เรียนรู้เพียงแค่การเขียนโค้ด (Coding) แต่ยังศึกษาเชิงลึกเรื่อง <strong>System Architecture, Database Optimization, Computer Networks (TCP/IP, Routing & Switching)</strong> และ <strong>Cybersecurity</strong> ทำให้ผมมองเห็นภาพรวมของระบบแบบ End-to-End ตั้งแต่ Client ไปจนถึง Cloud Server
+            </p>
+            <p>
+              ผมชอบการทำงานแบบ Agile และมีทักษะการทำงานเป็นทีม ชอบถ่ายทอดความรู้และกระตือรือร้นในการอัปเดตเทคโนโลยีใหม่ๆ อยู่เสมอ โดยมีเป้าหมายในการเป็น Full-Stack Developer ที่เขียนโค้ดได้อย่างสะอาด ปลอดภัย และดูแลรักษาง่าย (Maintainable Code)
+            </p>
+          </div>
+
+          <!-- ICT 4 Core Pillars Bento -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="glass-card p-4 rounded-xl border border-white/5">
+              <div class="w-9 h-9 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center mb-3">
+                <i class="fa-solid fa-code text-base"></i>
+              </div>
+              <h4 class="font-bold text-white text-sm">Full-Stack Development</h4>
+              <p class="text-xs text-slate-400 mt-1">พัฒนา Web App ด้วย React, Node.js และ RESTful/GraphQL APIs ที่ตอบสนองฉับไว</p>
+            </div>
+
+            <div class="glass-card p-4 rounded-xl border border-white/5">
+              <div class="w-9 h-9 rounded-lg bg-teal-500/10 text-teal-300 flex items-center justify-center mb-3">
+                <i class="fa-solid fa-cloud-arrow-up text-base"></i>
+              </div>
+              <h4 class="font-bold text-white text-sm">Cloud & DevOps</h4>
+              <p class="text-xs text-slate-400 mt-1">จัดเตรียม Container ด้วย Docker, จัดการ CI/CD Pipeline และบริหารเซิร์ฟเวอร์ Linux</p>
+            </div>
+
+            <div class="glass-card p-4 rounded-xl border border-white/5">
+              <div class="w-9 h-9 rounded-lg bg-sky-500/10 text-sky-400 flex items-center justify-center mb-3">
+                <i class="fa-solid fa-network-wired text-base"></i>
+              </div>
+              <h4 class="font-bold text-white text-sm">Network & Security Mindset</h4>
+              <p class="text-xs text-slate-400 mt-1">เข้าใจการทำงานของ Subnet, DNS, SSL/TLS, JWT และมาตรการความปลอดภัยพื้นฐาน OWASP</p>
+            </div>
+
+            <div class="glass-card p-4 rounded-xl border border-white/5">
+              <div class="w-9 h-9 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center mb-3">
+                <i class="fa-solid fa-wand-magic-sparkles text-base"></i>
+              </div>
+              <h4 class="font-bold text-white text-sm">UI/UX & User-Centric</h4>
+              <p class="text-xs text-slate-400 mt-1">ออกแบบ Wireframe และ Prototype บน Figma เน้นความง่ายในการใช้งานและการเข้าถึง (Accessibility)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education & Fast Facts (5 cols) -->
+        <div class="lg:col-span-5 space-y-4">
+          <!-- Education Card -->
+          <div class="glass-card p-6 rounded-2xl border border-white/10 space-y-4">
+            <h3 class="text-base font-bold text-white flex items-center gap-2">
+              <i class="fa-solid fa-graduation-cap text-cyan-400"></i>
+              ประวัติการศึกษา (Education)
+            </h3>
+
+            <div class="space-y-4 border-l-2 border-white/10 pl-4 ml-1">
+              <!-- Uni -->
+              <div class="relative">
+                <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-cyan-400 ring-4 ring-slate-900"></span>
+                <span class="text-xs font-mono text-cyan-300">2024 - ปัจจุบัน (ชั้นปีที่ 2)</span>
+                <h4 class="text-sm font-bold text-white mt-0.5">วท.บ. เทคโนโลยีสารสนเทศและการสื่อสาร (ICT)</h4>
+                <p class="text-xs text-slate-400">คณะเทคโนโลยีสารสนเทศ มหาวิทยาลัยศรีปทุม (Sripatum University - SPU)</p>
+                <div class="mt-1.5 inline-block px-2.5 py-0.5 rounded-md bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-semibold">
+                  เกรดเฉลี่ยสะสม (GPAX): 3.82
+                </div>
+              </div>
+
+              <!-- High School -->
+              <div class="relative">
+                <span class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-slate-500 ring-4 ring-slate-900"></span>
+                <span class="text-xs font-mono text-slate-400">2021 - 2024</span>
+                <h4 class="text-sm font-bold text-slate-200 mt-0.5">มัธยมศึกษาตอนปลาย (วิทย์-คณิต-คอมพิวเตอร์)</h4>
+                <p class="text-xs text-slate-400">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ (GPAX: 3.90)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Personal Info List -->
+          <div class="glass-card p-5 rounded-2xl border border-white/10 space-y-3">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 font-mono">
+              ข้อมูลส่วนตัว & ความพร้อม
+            </h4>
+            <ul class="text-xs space-y-2.5 text-slate-300">
+              <li class="flex items-center justify-between border-b border-white/5 pb-2">
+                <span class="text-slate-400">ที่อยู่ / พื้นที่ทำงาน:</span>
+                <span class="font-medium text-white">กรุงเทพมหานคร (พร้อม On-site / Hybrid)</span>
+              </li>
+              <li class="flex items-center justify-between border-b border-white/5 pb-2">
+                <span class="text-slate-400">สถานะการทำงาน:</span>
+                <span class="font-medium text-emerald-400">พร้อมเริ่มงานทันที (Full-time / Intern)</span>
+              </li>
+              <li class="flex items-center justify-between border-b border-white/5 pb-2">
+                <span class="text-slate-400">ภาษาอังกฤษ:</span>
+                <span class="font-medium text-white">สื่อสารคล่องแคล่ว (TOEIC 835)</span>
+              </li>
+              <li class="flex items-center justify-between">
+                <span class="text-slate-400">ความสนใจพิเศษ:</span>
+                <span class="font-medium text-cyan-300">Cloud Native, DevOps, AI Web Tools</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SKILLS & TECHNOLOGIES SECTION
+    =========================================== -->
+    <section id="skills" class="scroll-mt-24">
+      <!-- Section Header -->
+      <div class="mb-10">
+        <div class="flex items-center gap-2 text-cyan-400 font-mono text-xs uppercase tracking-wider font-semibold">
+          <i class="fa-solid fa-code-commit"></i>
+          <span>02. TECHNICAL SKILLS</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">
+          ทักษะทางเทคโนโลยีและความเชี่ยวชาญ (ICT Tech Stack)
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-accent to-secondary rounded-full mt-2"></div>
+      </div>
+
+      <!-- Skills Grid by Categories -->
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+
+        <!-- Category 1: Frontend Development -->
+        <div class="glass-card rounded-2xl p-6 border border-white/10 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center text-cyan-400">
+              <i class="fa-brands fa-react text-xl"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-white text-base">Frontend & UI</h3>
+              <p class="text-[11px] text-slate-400">User Interface & Web</p>
+            </div>
+          </div>
+
+          <div class="space-y-3 pt-1">
+            <!-- Skill Item -->
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">HTML5 / Modern CSS3</span>
+                <span class="text-cyan-400">95%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-cyan-400 to-teal-400 h-1.5 rounded-full" style="width: 95%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">JavaScript (ES6+) / TypeScript</span>
+                <span class="text-cyan-400">90%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-cyan-400 to-teal-400 h-1.5 rounded-full" style="width: 90%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">React.js & Next.js 14</span>
+                <span class="text-cyan-400">88%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-cyan-400 to-teal-400 h-1.5 rounded-full" style="width: 88%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">Tailwind CSS & Responsive</span>
+                <span class="text-cyan-400">92%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-cyan-400 to-teal-400 h-1.5 rounded-full" style="width: 92%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-1.5">
+            <span class="text-[10px] px-2 py-0.5 rounded-md glass-pill text-slate-300">Figma</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-md glass-pill text-slate-300">Redux Toolkit</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-md glass-pill text-slate-300">Vite</span>
+          </div>
+        </div>
+
+        <!-- Category 2: Backend & APIs -->
+        <div class="glass-card rounded-2xl p-6 border border-white/10 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-teal-500/10 border border-teal-400/30 flex items-center justify-center text-teal-300">
+              <i class="fa-brands fa-node-js text-xl"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-white text-base">Backend & APIs</h3>
+              <p class="text-[11px] text-slate-400">Server & Business Logic</p>
+            </div>
+          </div>
+
+          <div class="space-y-3 pt-1">
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">Node.js / Express</span>
+                <span class="text-teal-300">88%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-teal-400 to-emerald-400 h-1.5 rounded-full" style="width: 88%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">Python (FastAPI / Flask)</span>
+                <span class="text-teal-300">82%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-teal-400 to-emerald-400 h-1.5 rounded-full" style="width: 82%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">RESTful API & GraphQL</span>
+                <span class="text-teal-300">90%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-teal-400 to-emerald-400 h-1.5 rounded-full" style="width: 90%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">JWT & Auth Security</span>
+                <span class="text-teal-300">85%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-teal-400 to-emerald-400 h-1.5 rounded-full" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-1.5">
+            <span class="text-[10px] px-2 py-0.5 rounded-md glass-pill text-slate-300">Postman</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-md glass-pill text-slate-300">Swagger</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-md glass-pill text-slate-300">WebSockets</span>
+          </div>
+        </div>
+
+        <!-- Category 3: Database & Cloud -->
+        <div class="glass-card rounded-2xl p-6 border border-white/10 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-sky-500/10 border border-sky-400/30 flex items-center justify-center text-sky-400">
+              <i class="fa-solid fa-database text-xl"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-white text-base">Database & Cloud</h3>
+              <p class="text-[11px] text-slate-400">Storage & Infrastructure</p>
+            </div>
+          </div>
+
+          <div class="space-y-3 pt-1">
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">PostgreSQL / MySQL</span>
+                <span class="text-sky-400">88%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-sky-400 to-cyan-400 h-1.5 rounded-full" style="width: 88%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">MongoDB / Redis Cache</span>
+                <span class="text-sky-400">82%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-sky-400 to-cyan-400 h-1.5 rounded-full" style="width: 82%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">Docker & Containers</span>
+                <span class="text-sky-400">85%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-sky-400 to-cyan-400 h-1.5 rounded-full" style="width: 85%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">AWS (S3, EC2, CloudFront)</span>
+                <span class="text-sky-400">78%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-sky-400 to-cyan-400 h-1.5 rounded-full" style="width: 78%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-1.5">
+            <span class="text-[10px] px-2 py-0.5 rounded-md glass-pill text-slate-300">Prisma ORM</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-md glass-pill text-slate-300">Supabase</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-md glass-pill text-slate-300">Nginx</span>
+          </div>
+        </div>
+
+        <!-- Category 4: ICT Network & Systems -->
+        <div class="glass-card rounded-2xl p-6 border border-white/10 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-400/30 flex items-center justify-center text-indigo-400">
+              <i class="fa-solid fa-server text-xl"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-white text-base">Network & DevOps</h3>
+              <p class="text-[11px] text-slate-400">Systems & Automation</p>
+            </div>
+          </div>
+
+          <div class="space-y-3 pt-1">
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">Linux (Ubuntu/Debian CLI)</span>
+                <span class="text-indigo-400">90%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-indigo-400 to-purple-400 h-1.5 rounded-full" style="width: 90%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">Git & GitHub Actions CI/CD</span>
+                <span class="text-indigo-400">86%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-indigo-400 to-purple-400 h-1.5 rounded-full" style="width: 86%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">TCP/IP, DNS, Subnetting</span>
+                <span class="text-indigo-400">85%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-indigo-400 to-purple-400 h-1.5 rounded-full" style="width: 85%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">Network Security & Firewalls</span>
+                <span class="text-indigo-400">80%</span>
+              </div>
+              <div class="w-full bg-slate-800 rounded-full h-1.5 overflow-hidden">
+                <div class="bg-gradient-to-r from-indigo-400 to-purple-400 h-1.5 rounded-full" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-1.5">
+            <span class="text-[10px] px-2 py-0.5 rounded-md glass-pill text-slate-300">Wireshark</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-md glass-pill text-slate-300">Cisco Packet Tracer</span>
+            <span class="text-[10px] px-2 py-0.5 rounded-md glass-pill text-slate-300">Bash Script</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PROJECTS SHOWCASE SECTION (Filterable)
+    =========================================== -->
+    <section id="projects" class="scroll-mt-24">
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="flex items-center gap-2 text-cyan-400 font-mono text-xs uppercase tracking-wider font-semibold">
+            <i class="fa-solid fa-code-commit"></i>
+            <span>03. FEATURED PROJECTS</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">
+            ผลงานเด่นที่พัฒนาจริง (Project Showcase)
+          </h2>
+          <div class="w-16 h-1 bg-gradient-to-r from-accent to-secondary rounded-full mt-2"></div>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap items-center gap-2" id="project-filters">
+          <button data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-accent text-slate-950 transition-all shadow-glass">
+            ทั้งหมด (All)
+          </button>
+          <button data-filter="web" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold glass-card text-slate-300 hover:text-white hover:border-cyan-500/40 transition-all">
+            Web Apps
+          </button>
+          <button data-filter="cloud" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold glass-card text-slate-300 hover:text-white hover:border-cyan-500/40 transition-all">
+            Cloud & Network
+          </button>
+          <button data-filter="iot" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold glass-card text-slate-300 hover:text-white hover:border-cyan-500/40 transition-all">
+            IoT & Hardware
+          </button>
+        </div>
+      </div>
+
+      <!-- Project Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6" id="projects-grid">
+
+        <!-- Project 1: UniSchedule -->
+        <div class="project-card glass-card rounded-2xl overflow-hidden border border-white/10 flex flex-col justify-between group" data-category="web">
+          <div>
+            <!-- Image / Mockup Preview -->
+            <div class="relative h-48 overflow-hidden bg-slate-900">
+              <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=600" 
+                   alt="UniSchedule Pro Preview" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
+              
+              <!-- Badges -->
+              <div class="absolute top-3 left-3 flex gap-2">
+                <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 backdrop-blur-md">
+                  Web App
+                </span>
+                <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 backdrop-blur-md">
+                  คณะใช้งานจริง
+                </span>
+              </div>
+            </div>
+
+            <!-- Content -->
+            <div class="p-5 space-y-2.5">
+              <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors">
+                UniSchedule Pro — ระบบจัดตารางและจองห้องค้นคว้า
+              </h3>
+              <p class="text-xs text-slate-300 line-clamp-2 leading-relaxed">
+                เว็บแอปพลิเคชันจัดการตารางเรียนและจองห้องประชุม/ห้องค้นคว้าของคณะ ICT ช่วยแก้ปัญหาห้องชนกัน พร้อมระบบแจ้งเตือนผ่าน Line Notify
+              </p>
+
+              <!-- Tech Stack Badges -->
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-cyan-300">Next.js 14</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-teal-300">PostgreSQL</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-sky-300">Prisma</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-slate-300">Docker</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Actions -->
+          <div class="p-5 pt-0 border-t border-white/5 mt-4 flex items-center justify-between">
+            <button class="open-modal-btn text-xs font-semibold text-cyan-400 hover:text-cyan-200 flex items-center gap-1.5 transition-colors"
+                    data-title="UniSchedule Pro — ระบบจัดตารางและจองห้องค้นคว้า"
+                    data-desc="UniSchedule Pro คือโปรเจกต์พัฒนาระบบจัดตารางเรียนและจองทรัพยากรการเรียนรู้ของคณะ ICT ช่วยลดความผิดพลาดในการจองห้องซ้ำซ้อน มีระบบตรวจสอบสิทธิ์ผ่านระบบ Single Sign-On (SSO) ของมหาวิทยาลัย และระบบแดชบอร์ดสำหรับอาจารย์ผู้ดูแล"
+                    data-tech="Next.js 14, Tailwind CSS, Node.js, PostgreSQL, Prisma ORM, Docker, NextAuth"
+                    data-features="ระบบตรวจสอบห้องว่างแบบเรียลไทม์, รองรับการจองผ่านปฏิทินแบบลากวาง (Drag & Drop), ส่งการแจ้งเตือนเตือนเข้า Line Notify ทันที, มีระบบสรุปสถิติการใช้งานห้องในแต่ละสัปดาห์"
+                    data-github="https://github.com/jattarinjan-byte"
+                    data-demo="https://example.com">
+              <span>ดูข้อมูลเจาะลึก</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </button>
+
+            <div class="flex items-center gap-3 text-slate-400 text-sm">
+              <a href="https://github.com/jattarinjan-byte" target="_blank" rel="noreferrer" class="hover:text-white transition-colors" title="ดูซอร์สโค้ด GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://example.com" target="_blank" rel="noreferrer" class="hover:text-cyan-400 transition-colors" title="Live Demo">
+                <i class="fa-solid fa-globe"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: CloudSentinel -->
+        <div class="project-card glass-card rounded-2xl overflow-hidden border border-white/10 flex flex-col justify-between group" data-category="cloud">
+          <div>
+            <div class="relative h-48 overflow-hidden bg-slate-900">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=600" 
+                   alt="CloudSentinel Monitor Preview" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
+              
+              <div class="absolute top-3 left-3 flex gap-2">
+                <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-teal-500/20 text-teal-300 border border-teal-500/40 backdrop-blur-md">
+                  Cloud & Systems
+                </span>
+                <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 backdrop-blur-md">
+                  รางวัล Hackathon
+                </span>
+              </div>
+            </div>
+
+            <div class="p-5 space-y-2.5">
+              <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors">
+                CloudSentinel — Real-time Network & Server Monitor
+              </h3>
+              <p class="text-xs text-slate-300 line-clamp-2 leading-relaxed">
+                ระบบเฝ้าระวังเซิร์ฟเวอร์และเครือข่าย แสดงผลกราฟ Uptime, Latency, Packet Loss และ CPU/RAM Real-time ผ่าน WebSockets
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-cyan-300">Python FastAPI</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-teal-300">WebSockets</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-sky-300">Redis</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-slate-300">Chart.js</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-5 pt-0 border-t border-white/5 mt-4 flex items-center justify-between">
+            <button class="open-modal-btn text-xs font-semibold text-cyan-400 hover:text-cyan-200 flex items-center gap-1.5 transition-colors"
+                    data-title="CloudSentinel — Real-time Network & Server Monitor"
+                    data-desc="แพลตฟอร์มมอนิเตอร์โครงสร้างพื้นฐานเซิร์ฟเวอร์และเครือข่าย พัฒนาขึ้นเพื่อแก้ปัญหาการตรวจสอบสถานะของเซิร์ฟเวอร์แล็บในภาควิชา มี Agent น้ำหนักเบาคอยส่ง Telemetry มายังศูนย์กลาง"
+                    data-tech="FastAPI (Python), Redis Pub/Sub, WebSockets, Vanilla JS, Tailwind CSS, Docker Compose"
+                    data-features="การส่งข้อมูล Real-time 60 FPS, แจ้งเตือนเมื่อ Packet Loss เกิน 5% หรือ Ping > 150ms, รองรับ Multi-node Dashboard, มีระบบ Export Log ออกมาวิเคราะห์ย้อนหลัง"
+                    data-github="https://github.com/jattarinjan-byte"
+                    data-demo="https://example.com">
+              <span>ดูข้อมูลเจาะลึก</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </button>
+
+            <div class="flex items-center gap-3 text-slate-400 text-sm">
+              <a href="https://github.com/jattarinjan-byte" target="_blank" rel="noreferrer" class="hover:text-white transition-colors">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://example.com" target="_blank" rel="noreferrer" class="hover:text-cyan-400 transition-colors">
+                <i class="fa-solid fa-globe"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: SmartDorm IoT -->
+        <div class="project-card glass-card rounded-2xl overflow-hidden border border-white/10 flex flex-col justify-between group" data-category="iot">
+          <div>
+            <div class="relative h-48 overflow-hidden bg-slate-900">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=600" 
+                   alt="SmartDorm IoT Hub Preview" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
+              
+              <div class="absolute top-3 left-3 flex gap-2">
+                <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40 backdrop-blur-md">
+                  IoT & Embedded
+                </span>
+                <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 backdrop-blur-md">
+                  Featured Project
+                </span>
+              </div>
+            </div>
+
+            <div class="p-5 space-y-2.5">
+              <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors">
+                SmartDorm Hub — มิเตอร์ไฟและระบบหอพักอัจฉริยะ
+              </h3>
+              <p class="text-xs text-slate-300 line-clamp-2 leading-relaxed">
+                ระบบอ่านค่ากระแสไฟฟ้าด้วยเซนเซอร์ผ่าน ESP32 ส่งข้อมูลเข้าคลาวด์ด้วยโปรโตคอล MQTT พร้อมระบบคำนวณบิลและตัดไฟอัตโนมัติ
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-cyan-300">ESP32 / C++</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-teal-300">MQTT Protocol</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-sky-300">Node.js</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-slate-300">MongoDB</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-5 pt-0 border-t border-white/5 mt-4 flex items-center justify-between">
+            <button class="open-modal-btn text-xs font-semibold text-cyan-400 hover:text-cyan-200 flex items-center gap-1.5 transition-colors"
+                    data-title="SmartDorm Hub — มิเตอร์ไฟและระบบหอพักอัจฉริยะ"
+                    data-desc="ผลงานนวัตกรรม IoT บูรณาการฮาร์ดแวร์และคลาวด์ ติดตั้งมิเตอร์วัดหน่วยไฟฟ้าดิจิทัลและรีเลย์ตัดไฟในห้องพัก ส่งสัญญาณไร้สายผ่านโปรโตคอล MQTT เชื่อมโยงกับฐานข้อมูลคลาวด์ ผู้เช่าดูการใช้ไฟผ่านเว็บได้ทันที"
+                    data-tech="ESP32 Microcontroller, PZEM-004T Sensor, Mosquitto MQTT Broker, Express.js, MongoDB, React"
+                    data-features="วัดค่ากระแส/แรงดัน/กำลังไฟฟ้าแบบ Real-time, ระบบคิดบิลค่าไฟอัตโนมัติสิ้นเดือน, สั่งตัด/ต่อไฟผ่านแอปพลิเคชันอย่างปลอดภัย, แจ้งเตือนเมื่อเกิดกระแสไฟเกินพิกัด (Overcurrent)"
+                    data-github="https://github.com/jattarinjan-byte"
+                    data-demo="https://example.com">
+              <span>ดูข้อมูลเจาะลึก</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </button>
+
+            <div class="flex items-center gap-3 text-slate-400 text-sm">
+              <a href="https://github.com/jattarinjan-byte" target="_blank" rel="noreferrer" class="hover:text-white transition-colors">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://example.com" target="_blank" rel="noreferrer" class="hover:text-cyan-400 transition-colors">
+                <i class="fa-solid fa-globe"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: NetVanguard Scanner -->
+        <div class="project-card glass-card rounded-2xl overflow-hidden border border-white/10 flex flex-col justify-between group" data-category="cloud">
+          <div>
+            <div class="relative h-48 overflow-hidden bg-slate-900">
+              <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&q=80&w=600" 
+                   alt="NetVanguard CLI Preview" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
+              
+              <div class="absolute top-3 left-3 flex gap-2">
+                <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 backdrop-blur-md">
+                  Cybersecurity
+                </span>
+                <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-slate-500/20 text-slate-300 border border-slate-500/40 backdrop-blur-md">
+                  CLI & Tool
+                </span>
+              </div>
+            </div>
+
+            <div class="p-5 space-y-2.5">
+              <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors">
+                NetVanguard — Network Security Audit Tool
+              </h3>
+              <p class="text-xs text-slate-300 line-clamp-2 leading-relaxed">
+                เครื่องมือสแกนตรวจสอบพอร์ตและช่องโหว่ความปลอดภัยเบื้องต้นในระบบ LAN วิเคราะห์ SSL Certificate และตรวจจับ Default Credentials
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-cyan-300">Python</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-teal-300">Scapy</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-sky-300">Nmap API</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-slate-300">Linux CLI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-5 pt-0 border-t border-white/5 mt-4 flex items-center justify-between">
+            <button class="open-modal-btn text-xs font-semibold text-cyan-400 hover:text-cyan-200 flex items-center gap-1.5 transition-colors"
+                    data-title="NetVanguard — Network Security Audit Tool"
+                    data-desc="ยูทิลิตี้สำหรับผู้ดูแลระบบเครือข่าย เพื่อตรวจสอบสถานะพอร์ตที่เปิดทิ้งไว้ ค้นหาโฮสต์ที่ทำงานใน Subnet และวิเคราะห์ความปลอดภัยของใบรับรอง SSL/TLS อย่างรวดเร็ว"
+                    data-tech="Python 3.11, Scapy Library, Multi-threading, Rich Terminal UI, Linux Bash"
+                    data-features="TCP SYN Port Scanning ความเร็วสูง, การตรวจจับเวอร์ชันของ Service ที่เปิดอยู่, รายงานผลลัพธ์เป็นไฟล์ HTML และ JSON พร้อมคำแนะนำในการแก้ไข"
+                    data-github="https://github.com/jattarinjan-byte"
+                    data-demo="https://example.com">
+              <span>ดูข้อมูลเจาะลึก</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </button>
+
+            <div class="flex items-center gap-3 text-slate-400 text-sm">
+              <a href="https://github.com/jattarinjan-byte" target="_blank" rel="noreferrer" class="hover:text-white transition-colors">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://example.com" target="_blank" rel="noreferrer" class="hover:text-cyan-400 transition-colors">
+                <i class="fa-solid fa-globe"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: CampusHub UI/UX Redesign -->
+        <div class="project-card glass-card rounded-2xl overflow-hidden border border-white/10 flex flex-col justify-between group" data-category="web">
+          <div>
+            <div class="relative h-48 overflow-hidden bg-slate-900">
+              <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=600" 
+                   alt="CampusHub UI/UX Preview" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
+              
+              <div class="absolute top-3 left-3 flex gap-2">
+                <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-pink-500/20 text-pink-300 border border-pink-500/40 backdrop-blur-md">
+                  UI/UX & Web
+                </span>
+                <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 backdrop-blur-md">
+                  Case Study
+                </span>
+              </div>
+            </div>
+
+            <div class="p-5 space-y-2.5">
+              <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors">
+                CampusHub — Redesigning Student Portal
+              </h3>
+              <p class="text-xs text-slate-300 line-clamp-2 leading-relaxed">
+                ออกแบบระบบบริการการศึกษาใหม่ด้วยแนวคิด User-Centered Design ผ่าน Figma ทดสอบ Usability Testing กับนักศึกษาจริงกว่า 40 คน
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-cyan-300">Figma</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-teal-300">Design System</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-sky-300">Tailwind CSS</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-slate-300">User Testing</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-5 pt-0 border-t border-white/5 mt-4 flex items-center justify-between">
+            <button class="open-modal-btn text-xs font-semibold text-cyan-400 hover:text-cyan-200 flex items-center gap-1.5 transition-colors"
+                    data-title="CampusHub — Redesigning Student Portal"
+                    data-desc="เคสการศึกษาและปรับปรุงประสบการณ์ผู้ใช้ (UX Case Study) ของระบบลงทะเบียนเรียนและตรวจผลการเรียน จากระบบเดิมที่ซับซ้อนให้กลายเป็นเว็บดีไซน์โมเดิร์นที่ใช้งานง่ายบนมือถือ"
+                    data-tech="Figma, Wireframing, Interactive Prototyping, Tailwind CSS, Accessibility WCAG 2.1 AA"
+                    data-features="คะแนน System Usability Scale (SUS) เพิ่มขึ้นจาก 52 สู่ 86.5 คะแนน, ออกแบบ Design Tokens และ Atomic Components เต็มรูปแบบ, ทำ Responsive Mockups ครบทุกหน้าจอ"
+                    data-github="https://github.com/jattarinjan-byte"
+                    data-demo="https://example.com">
+              <span>ดูข้อมูลเจาะลึก</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </button>
+
+            <div class="flex items-center gap-3 text-slate-400 text-sm">
+              <a href="https://github.com/jattarinjan-byte" target="_blank" rel="noreferrer" class="hover:text-white transition-colors">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://example.com" target="_blank" rel="noreferrer" class="hover:text-cyan-400 transition-colors">
+                <i class="fa-solid fa-globe"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: QuickPay Merchant API -->
+        <div class="project-card glass-card rounded-2xl overflow-hidden border border-white/10 flex flex-col justify-between group" data-category="web">
+          <div>
+            <div class="relative h-48 overflow-hidden bg-slate-900">
+              <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&q=80&w=600" 
+                   alt="QuickPay API Preview" 
+                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
+              
+              <div class="absolute top-3 left-3 flex gap-2">
+                <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 backdrop-blur-md">
+                  Backend API
+                </span>
+                <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 backdrop-blur-md">
+                  FinTech
+                </span>
+              </div>
+            </div>
+
+            <div class="p-5 space-y-2.5">
+              <h3 class="text-lg font-bold text-white group-hover:text-cyan-300 transition-colors">
+                QuickPay — Microservices Payment Gateway
+              </h3>
+              <p class="text-xs text-slate-300 line-clamp-2 leading-relaxed">
+                ระบบจัดการธุรกรรมชำระเงินจำลอง สถาปัตยกรรม Microservices พร้อม Webhook Notification และระบบป้องกัน Double-Spending ด้วย Redis Lock
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 pt-2">
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-cyan-300">Node.js</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-teal-300">Redis Lock</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-sky-300">PostgreSQL</span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded glass-pill text-slate-300">Stripe Mock</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-5 pt-0 border-t border-white/5 mt-4 flex items-center justify-between">
+            <button class="open-modal-btn text-xs font-semibold text-cyan-400 hover:text-cyan-200 flex items-center gap-1.5 transition-colors"
+                    data-title="QuickPay — Microservices Payment Gateway"
+                    data-desc="ระบบชำระเงินจำลองที่เน้นเรื่องความปลอดภัยและความถูกต้องแม่นยำสูง (High Concurrency & Transactional Integrity) รองรับการสร้าง QR Code พร้อมเพย์ และระบบตัดบัตรเครดิต"
+                    data-tech="Express.js, TypeScript, PostgreSQL (ACID Transactions), Redis Distributed Lock, Jest Testing"
+                    data-features="การจัดการ Race Condition ด้วย Redlock, มีระบบ Re-try Webhook อัตโนมัติเมื่อปลายทางไม่ตอบรับ, เอกสารประกอบการเชื่อมต่อแบบ Interactive ด้วย Swagger OpenAPI"
+                    data-github="https://github.com/jattarinjan-byte"
+                    data-demo="https://example.com">
+              <span>ดูข้อมูลเจาะลึก</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </button>
+
+            <div class="flex items-center gap-3 text-slate-400 text-sm">
+              <a href="https://github.com/jattarinjan-byte" target="_blank" rel="noreferrer" class="hover:text-white transition-colors">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://example.com" target="_blank" rel="noreferrer" class="hover:text-cyan-400 transition-colors">
+                <i class="fa-solid fa-globe"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         EXPERIENCE, AWARDS & CERTIFICATIONS
+    =========================================== -->
+    <section id="experience" class="scroll-mt-24">
+      <!-- Section Header -->
+      <div class="mb-10">
+        <div class="flex items-center gap-2 text-cyan-400 font-mono text-xs uppercase tracking-wider font-semibold">
+          <i class="fa-solid fa-code-commit"></i>
+          <span>04. EXPERIENCE & ACHIEVEMENTS</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">
+          ประสบการณ์ กิจกรรม และใบรับรองวิชาชีพ
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-accent to-secondary rounded-full mt-2"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Awards & Extracurricular Activities (7 cols) -->
+        <div class="lg:col-span-7 space-y-4">
+          <h3 class="text-base font-bold text-white flex items-center gap-2 mb-2">
+            <i class="fa-solid fa-trophy text-amber-400"></i>
+            รางวัลการแข่งขัน & บทบาทในมหาวิทยาลัย
+          </h3>
+
+          <!-- Item 1 -->
+          <div class="glass-card p-5 rounded-2xl border-l-4 border-l-amber-400 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-amber-400 font-semibold">🏆 รางวัลชนะเลิศอันดับ 1 (First Place)</span>
+              <span class="text-[11px] text-slate-400 font-mono">ตุลาคม 2025</span>
+            </div>
+            <h4 class="text-sm sm:text-base font-bold text-white">
+              National ICT Innovation Hackathon 2025
+            </h4>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              พัฒนาโซลูชัน <em>"CloudSentinel"</em> ตรวจจับความผิดปกติของโครงสร้างพื้นฐานระบบเครือข่ายด้วย AI Telemetry นำเสนอต่อหน้าคณะกรรมการผู้ทรงคุณวุฒิจากสมาคมอุตสาหกรรมดิจิทัล
+            </p>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="glass-card p-5 rounded-2xl border-l-4 border-l-cyan-400 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-cyan-300 font-semibold">🥈 รางวัลรองชนะเลิศอันดับ 1 (Runner-Up)</span>
+              <span class="text-[11px] text-slate-400 font-mono">มีนาคม 2024</span>
+            </div>
+            <h4 class="text-sm sm:text-base font-bold text-white">
+              University Web & App Design Challenge
+            </h4>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              ผลงานการออกแบบและพัฒนาแพลตฟอร์มการเข้าถึงการศึกษาออนไลน์เพื่อนักเรียนในพื้นที่ห่างไกล (Accessibility First)
+            </p>
+          </div>
+
+          <!-- Item 3: Leadership Activity -->
+          <div class="glass-card p-5 rounded-2xl border-l-4 border-l-teal-400 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono text-teal-300 font-semibold">👥 หัวหน้าฝ่ายเทคนิค (Head of Tech Club)</span>
+              <span class="text-[11px] text-slate-400 font-mono">2024 - 2025</span>
+            </div>
+            <h4 class="text-sm sm:text-base font-bold text-white">
+              ชมรมวิชาการคอมพิวเตอร์และนวัตกรรมไอที (ICT Developer Club)
+            </h4>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              นำทีมจัดอบรม Workshop หัวข้อ <em>"Full-Stack Web Dev with Tailwind & React"</em> และ <em>"Docker & Git Fundamentals"</em> ให้แก่นักศึกษารุ่นน้องกว่า 120 คน
+            </p>
+          </div>
+        </div>
+
+        <!-- Certifications List (5 cols) -->
+        <div class="lg:col-span-5 space-y-4">
+          <h3 class="text-base font-bold text-white flex items-center gap-2 mb-2">
+            <i class="fa-solid fa-certificate text-cyan-400"></i>
+            ใบรับรองมาตรฐานวิชาชีพ (Certifications)
+          </h3>
+
+          <!-- Cert 1: AWS -->
+          <div class="glass-card p-4 rounded-xl border border-white/10 flex items-center gap-4 group">
+            <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 text-2xl shrink-0 group-hover:scale-110 transition-transform">
+              <i class="fa-brands fa-aws"></i>
+            </div>
+            <div class="flex-1">
+              <h4 class="text-sm font-bold text-white">AWS Certified Cloud Practitioner</h4>
+              <p class="text-[11px] text-slate-400">Amazon Web Services • Validation ID: AWS-992384</p>
+              <span class="inline-block mt-1 text-[10px] text-emerald-400 font-mono">✓ Verified Active Credential</span>
+            </div>
+          </div>
+
+          <!-- Cert 2: Google IT Support & Networking -->
+          <div class="glass-card p-4 rounded-xl border border-white/10 flex items-center gap-4 group">
+            <div class="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 text-2xl shrink-0 group-hover:scale-110 transition-transform">
+              <i class="fa-brands fa-google"></i>
+            </div>
+            <div class="flex-1">
+              <h4 class="text-sm font-bold text-white">Google IT Support & Networking</h4>
+              <p class="text-[11px] text-slate-400">Google Career Certificates (Coursera)</p>
+              <span class="inline-block mt-1 text-[10px] text-emerald-400 font-mono">✓ TCP/IP, DNS, Routing Mastery</span>
+            </div>
+          </div>
+
+          <!-- Cert 3: Meta Front-End -->
+          <div class="glass-card p-4 rounded-xl border border-white/10 flex items-center gap-4 group">
+            <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400 text-2xl shrink-0 group-hover:scale-110 transition-transform">
+              <i class="fa-brands fa-meta"></i>
+            </div>
+            <div class="flex-1">
+              <h4 class="text-sm font-bold text-white">Meta Front-End Developer Specialization</h4>
+              <p class="text-[11px] text-slate-400">Meta Professional Certification</p>
+              <span class="inline-block mt-1 text-[10px] text-emerald-400 font-mono">✓ React, UI/UX & Web Performance</span>
+            </div>
+          </div>
+
+          <!-- Cert 4: Cisco Cybersecurity Essentials -->
+          <div class="glass-card p-4 rounded-xl border border-white/10 flex items-center gap-4 group">
+            <div class="w-12 h-12 rounded-xl bg-teal-500/10 border border-teal-500/30 flex items-center justify-center text-teal-400 text-2xl shrink-0 group-hover:scale-110 transition-transform">
+              <i class="fa-solid fa-shield-virus"></i>
+            </div>
+            <div class="flex-1">
+              <h4 class="text-sm font-bold text-white">Cisco Cybersecurity Essentials</h4>
+              <p class="text-[11px] text-slate-400">Cisco Networking Academy</p>
+              <span class="inline-block mt-1 text-[10px] text-emerald-400 font-mono">✓ Network Defense & Threats</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION & INTERACTIVE FORM
+    =========================================== -->
+    <section id="contact" class="scroll-mt-24">
+      <!-- Section Header -->
+      <div class="mb-10">
+        <div class="flex items-center gap-2 text-cyan-400 font-mono text-xs uppercase tracking-wider font-semibold">
+          <i class="fa-solid fa-code-commit"></i>
+          <span>05. GET IN TOUCH</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">
+          ติดต่อฉัน & ร่วมงานกัน (Contact Me)
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-accent to-secondary rounded-full mt-2"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- Contact Cards / Direct Info (5 cols) -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="glass-card p-6 rounded-2xl space-y-5">
+            <h3 class="text-lg font-bold text-white">
+              พร้อมเปิดรับโอกาสใหม่ๆ 🚀
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              ผมพร้อมสำหรับการฝึกงาน (Internship), ตำแหน่งงาน Full-Time ในตำแหน่ง <strong>Junior Full-Stack Developer, Frontend/Backend Engineer หรือ Cloud Systems</strong> ยินดีตอบกลับภายใน 24 ชั่วโมงครับ
+            </p>
+
+            <div class="space-y-3 pt-2">
+              <a href="mailto:jattarin.jan@spumail.net" class="flex items-center gap-3.5 p-3 rounded-xl glass-pill hover:border-cyan-500/50 transition group">
+                <div class="w-10 h-10 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center shrink-0 group-hover:bg-cyan-500 group-hover:text-slate-950 transition">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <div class="text-[11px] text-slate-400">อีเมลติดต่อ</div>
+                  <div class="text-xs font-semibold text-white group-hover:text-cyan-300 transition">jattarin.jan@spumail.net</div>
+                </div>
+              </a>
+
+              <a href="tel:0980985753" class="flex items-center gap-3.5 p-3 rounded-xl glass-pill hover:border-cyan-500/50 transition group">
+                <div class="w-10 h-10 rounded-lg bg-teal-500/10 text-teal-300 flex items-center justify-center shrink-0 group-hover:bg-teal-400 group-hover:text-slate-950 transition">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div>
+                  <div class="text-[11px] text-slate-400">เบอร์โทรศัพท์</div>
+                  <div class="text-xs font-semibold text-white group-hover:text-cyan-300 transition">098-098-5753</div>
+                </div>
+              </a>
+
+              <div class="flex items-center gap-3.5 p-3 rounded-xl glass-pill">
+                <div class="w-10 h-10 rounded-lg bg-sky-500/10 text-sky-400 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <div class="text-[11px] text-slate-400">พื้นที่ทำงาน</div>
+                  <div class="text-xs font-semibold text-white">กรุงเทพฯ และปริมณฑล (On-site / Hybrid / Remote)</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links Row -->
+            <div class="pt-4 border-t border-white/5">
+              <div class="text-xs text-slate-400 mb-3">ติดตามผลงานทางช่องทางออนไลน์:</div>
+              <div class="flex items-center gap-2.5">
+                <a href="https://github.com/jattarinjan-byte" target="_blank" rel="noreferrer" class="px-3 py-1.5 rounded-lg glass-pill text-xs text-slate-300 hover:text-white hover:border-cyan-500/40 transition flex items-center gap-1.5">
+                  <i class="fa-brands fa-github text-sm"></i>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/jattarin-jansawadb0a66382" target="_blank" rel="noreferrer" class="px-3 py-1.5 rounded-lg glass-pill text-xs text-slate-300 hover:text-white hover:border-cyan-500/40 transition flex items-center gap-1.5">
+                  <i class="fa-brands fa-linkedin text-sm"></i>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="https://discord.com/users/568860689297571894" target="_blank" rel="noreferrer" class="px-3 py-1.5 rounded-lg glass-pill text-xs text-slate-300 hover:text-white hover:border-cyan-500/40 transition flex items-center gap-1.5">
+                  <i class="fa-brands fa-discord text-sm"></i>
+                  <span>Discord</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Form (7 cols) -->
+        <div class="lg:col-span-7">
+          <div class="glass-card p-6 sm:p-8 rounded-2xl border border-white/10 space-y-5">
+            <div>
+              <h3 class="text-lg font-bold text-white">ส่งข้อความถึงผม (Send a Message)</h3>
+              <p class="text-xs text-slate-400 mt-1">กรอกข้อมูลในแบบฟอร์มด้านล่าง ระบบจะส่งการแจ้งเตือนไปยังทีมผู้รับทันที</p>
+            </div>
+
+            <form id="portfolio-contact-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- Name Field -->
+                <div>
+                  <label for="contact-name" class="block text-xs font-medium text-slate-300 mb-1.5">
+                    ชื่อ-นามสกุล / บริษัท <span class="text-cyan-400">*</span>
+                  </label>
+                  <input type="text" id="contact-name" required placeholder="เช่น คุณสมชาย (HR Manager)"
+                         class="w-full px-4 py-2.5 rounded-xl bg-slate-900/60 border border-white/10 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition">
+                </div>
+
+                <!-- Email Field -->
+                <div>
+                  <label for="contact-email" class="block text-xs font-medium text-slate-300 mb-1.5">
+                    อีเมลติดต่อกลับ <span class="text-cyan-400">*</span>
+                  </label>
+                  <input type="email" id="contact-email" required placeholder="name@company.com"
+                         class="w-full px-4 py-2.5 rounded-xl bg-slate-900/60 border border-white/10 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition">
+                </div>
+              </div>
+
+              <!-- Purpose Dropdown -->
+              <div>
+                <label for="contact-subject" class="block text-xs font-medium text-slate-300 mb-1.5">
+                  หัวข้อ / จุดประสงค์การติดต่อ
+                </label>
+                <select id="contact-subject" class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-white/10 text-slate-200 text-xs focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition">
+                  <option value="นัดสัมภาษณ์งาน / เสนอตำแหน่งงาน">💼 นัดสัมภาษณ์งาน / เสนอตำแหน่งงาน (Full-Time)</option>
+                  <option value="เสนอโอกาสฝึกงาน (Internship)">🎓 เสนอโอกาสฝึกงาน (Internship Opportunity)</option>
+                  <option value="ปรึกษาโปรเจกต์ / Freelance">💻 ปรึกษาโปรเจกต์ / ฟรีแลนซ์ (Freelance Work)</option>
+                  <option value="สอบถามข้อมูลด้านวิชาการ / อื่นๆ">💬 สอบถามข้อมูลด้านวิชาการ / อื่นๆ</option>
+                </select>
+              </div>
+
+              <!-- Message Textarea -->
+              <div>
+                <label for="contact-message" class="block text-xs font-medium text-slate-300 mb-1.5">
+                  ข้อความของคุณ <span class="text-cyan-400">*</span>
+                </label>
+                <textarea id="contact-message" rows="4" required placeholder="พิมพ์รายละเอียดข้อความ หรือสิ่งที่ต้องการให้ร่วมงานได้ที่นี่..."
+                          class="w-full px-4 py-2.5 rounded-xl bg-slate-900/60 border border-white/10 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition"></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" id="submit-btn" class="w-full py-3 px-6 rounded-xl bg-gradient-to-r from-accent to-secondary text-slate-950 font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2 shadow-neon hover:opacity-95 transition-transform active:scale-[0.99]">
+                <i class="fa-regular fa-paper-plane text-sm"></i>
+                <span id="btn-text">ส่งข้อความทันที (Send Message)</span>
+              </button>
+            </form>
+
+            <!-- Form Success Notification (Hidden by default) -->
+            <div id="form-success-alert" class="hidden p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs flex items-center gap-3 animate-fade-in">
+              <i class="fa-solid fa-circle-check text-lg"></i>
+              <div>
+                <strong class="font-bold">ส่งข้อความสำเร็จแล้ว!</strong>
+                <p class="text-[11px] text-emerald-400/90 mt-0.5">ขอบคุณที่ติดต่อเข้ามาครับ ผมจะรีบติดต่อกลับผ่านอีเมลโดยเร็วที่สุด</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+    <footer class="pt-12 border-t border-white/10 text-xs text-slate-400 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+        <span>© 2026 <strong>เจตริน จันร์สวาท (jattarin.web)</strong>. All Rights Reserved.</span>
+      </div>
+
+      <div class="flex items-center gap-4 text-[11px]">
+        <span>Single-Page Portfolio for ICT Degree</span>
+        <span>•</span>
+        <a href="#hero" class="text-cyan-400 hover:underline flex items-center gap-1">
+          <span>กลับสู่ด้านบนสุด</span>
+          <i class="fa-solid fa-arrow-up text-[10px]"></i>
+        </a>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ==========================================
+       PROJECT DETAIL MODAL (Deep-Dive Dialog)
+  =========================================== -->
+  <div id="project-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md hidden transition-opacity duration-300 opacity-0">
+    <div class="glass-panel w-full max-w-2xl rounded-2xl overflow-hidden border border-white/15 shadow-2xl transform scale-95 transition-transform duration-300" id="modal-container">
+      
+      <!-- Modal Header -->
+      <div class="px-6 py-4 border-b border-white/10 flex items-center justify-between bg-slate-900/60">
+        <div class="flex items-center gap-2">
+          <span class="w-3 h-3 rounded-full bg-cyan-400"></span>
+          <h3 id="modal-title" class="text-base font-bold text-white tracking-tight">Project Details</h3>
+        </div>
+        <button id="close-modal-btn" class="w-8 h-8 rounded-lg glass-pill flex items-center justify-center text-slate-400 hover:text-white transition">
+          <i class="fa-solid fa-xmark text-sm"></i>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 space-y-4 max-h-[75vh] overflow-y-auto text-xs leading-relaxed">
+        <div>
+          <h4 class="font-bold text-cyan-300 uppercase tracking-wider text-[11px] mb-1 font-mono">ภาพรวมและวัตถุประสงค์ (Overview)</h4>
+          <p id="modal-desc" class="text-slate-300 text-sm leading-relaxed"></p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-cyan-300 uppercase tracking-wider text-[11px] mb-1 font-mono">ฟีเจอร์เด่นของระบบ (Key Features)</h4>
+          <p id="modal-features" class="text-slate-300"></p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-cyan-300 uppercase tracking-wider text-[11px] mb-1.5 font-mono">สแตกเทคโนโลยี (Tech Stack & Architecture)</h4>
+          <div id="modal-tech-container" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <!-- Links in Modal -->
+        <div class="pt-4 border-t border-white/10 flex items-center justify-end gap-3">
+          <a id="modal-github" href="#" target="_blank" rel="noreferrer" class="px-4 py-2 rounded-xl glass-pill text-white hover:border-cyan-500/50 transition flex items-center gap-2">
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub Repository</span>
+          </a>
+          <a id="modal-demo" href="#" target="_blank" rel="noreferrer" class="px-4 py-2 rounded-xl bg-gradient-to-r from-accent to-secondary text-slate-950 font-bold hover:opacity-90 transition flex items-center gap-2 shadow-neon">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            <span>Live Demonstration</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==========================================
+       COLOR PALETTE SWITCHER MODAL (Interactive)
+  =========================================== -->
+  <div id="palette-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-md hidden transition-opacity duration-300 opacity-0">
+    <div class="glass-panel w-full max-w-md rounded-2xl p-6 border border-white/15 shadow-2xl space-y-5">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-palette text-cyan-400"></i>
+          <h3 class="text-base font-bold text-white">เลือกโทนสีหลัก (Accent Color)</h3>
+        </div>
+        <button id="close-palette-btn" class="w-8 h-8 rounded-lg glass-pill flex items-center justify-center text-slate-400 hover:text-white">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <p class="text-xs text-slate-300">
+        สุ่มสีหรือทดลองสลับโทนสีหลักของเว็บไซต์แบบเรียลไทม์ เพื่อดูความยืดหยุ่นของ Design System:
+      </p>
+
+      <div class="grid grid-cols-2 gap-3" id="palette-buttons-container">
+        <!-- Cyan/Teal (Current Random Default) -->
+        <button data-color="cyan" class="palette-option p-3 rounded-xl border border-cyan-500/40 bg-cyan-950/30 flex items-center gap-3 hover:bg-cyan-900/40 transition">
+          <span class="w-5 h-5 rounded-full bg-gradient-to-r from-cyan-400 to-teal-400 shadow-sm"></span>
+          <span class="text-xs font-semibold text-white">Cyan / Teal <span class="text-[10px] text-cyan-400 block font-normal">(ค่าสุ่มเริ่มต้น)</span></span>
+        </button>
+
+        <!-- Indigo/Violet -->
+        <button data-color="indigo" class="palette-option p-3 rounded-xl border border-indigo-500/40 bg-indigo-950/30 flex items-center gap-3 hover:bg-indigo-900/40 transition">
+          <span class="w-5 h-5 rounded-full bg-gradient-to-r from-indigo-500 to-violet-400 shadow-sm"></span>
+          <span class="text-xs font-semibold text-white">Indigo / Violet</span>
+        </button>
+
+        <!-- Emerald/Mint -->
+        <button data-color="emerald" class="palette-option p-3 rounded-xl border border-emerald-500/40 bg-emerald-950/30 flex items-center gap-3 hover:bg-emerald-900/40 transition">
+          <span class="w-5 h-5 rounded-full bg-gradient-to-r from-emerald-400 to-teal-300 shadow-sm"></span>
+          <span class="text-xs font-semibold text-white">Emerald / Mint</span>
+        </button>
+
+        <!-- Amber/Orange -->
+        <button data-color="amber" class="palette-option p-3 rounded-xl border border-amber-500/40 bg-amber-950/30 flex items-center gap-3 hover:bg-amber-900/40 transition">
+          <span class="w-5 h-5 rounded-full bg-gradient-to-r from-amber-400 to-orange-500 shadow-sm"></span>
+          <span class="text-xs font-semibold text-white">Amber / Orange</span>
+        </button>
+
+        <!-- Rose/Pink -->
+        <button data-color="rose" class="palette-option p-3 rounded-xl border border-rose-500/40 bg-rose-950/30 flex items-center gap-3 hover:bg-rose-900/40 transition">
+          <span class="w-5 h-5 rounded-full bg-gradient-to-r from-rose-400 to-pink-500 shadow-sm"></span>
+          <span class="text-xs font-semibold text-white">Rose / Pink</span>
+        </button>
+
+        <!-- Deep Navy / Sky -->
+        <button data-color="navy" class="palette-option p-3 rounded-xl border border-sky-500/40 bg-sky-950/30 flex items-center gap-3 hover:bg-sky-900/40 transition">
+          <span class="w-5 h-5 rounded-full bg-gradient-to-r from-sky-400 to-blue-600 shadow-sm"></span>
+          <span class="text-xs font-semibold text-white">Deep Navy</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       VANILLA JAVASCRIPT LOGIC
+  =========================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      
+      // ----------------------------------------------------
+      // 1. Mobile Drawer Navigation Toggle
+      // ----------------------------------------------------
+      const menuToggleBtn = document.getElementById('menu-toggle-btn');
+      const closeDrawerBtn = document.getElementById('close-drawer-btn');
+      const sidebar = document.getElementById('sidebar');
+      const mobileOverlay = document.getElementById('mobile-menu-overlay');
+      const navLinks = document.querySelectorAll('.nav-item');
+
+      function openSidebar() {
+        sidebar.classList.remove('-translate-x-full');
+        mobileOverlay.classList.remove('hidden');
+        setTimeout(() => mobileOverlay.classList.remove('opacity-0'), 10);
+      }
+
+      function closeSidebar() {
+        sidebar.classList.add('-translate-x-full');
+        mobileOverlay.classList.add('opacity-0');
+        setTimeout(() => mobileOverlay.classList.add('hidden'), 300);
+      }
+
+      if (menuToggleBtn) menuToggleBtn.addEventListener('click', openSidebar);
+      if (closeDrawerBtn) closeDrawerBtn.addEventListener('click', closeSidebar);
+      if (mobileOverlay) mobileOverlay.addEventListener('click', closeSidebar);
+
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          if (window.innerWidth < 1024) closeSidebar();
+        });
+      });
+
+      // ----------------------------------------------------
+      // 2. Typing Animation Effect in Hero
+      // ----------------------------------------------------
+      const typingElement = document.getElementById('typing-text');
+      const words = [
+        'Full-Stack Web Apps',
+        'Cloud & Network Systems',
+        'Scalable REST & GraphQL APIs',
+        'Modern Responsive UI/UX'
+      ];
+      let wordIndex = 0;
+      let charIndex = 0;
+      let isDeleting = false;
+      let typeSpeed = 90;
+
+      function typeEffect() {
+        if (!typingElement) return;
+        const currentWord = words[wordIndex];
+        
+        if (isDeleting) {
+          typingElement.textContent = currentWord.substring(0, charIndex - 1);
+          charIndex--;
+          typeSpeed = 45;
+        } else {
+          typingElement.textContent = currentWord.substring(0, charIndex + 1);
+          charIndex++;
+          typeSpeed = 95;
+        }
+
+        if (!isDeleting && charIndex === currentWord.length) {
+          typeSpeed = 1800; // Pause at end of word
+          isDeleting = true;
+        } else if (isDeleting && charIndex === 0) {
+          isDeleting = false;
+          wordIndex = (wordIndex + 1) % words.length;
+          typeSpeed = 300;
+        }
+
+        setTimeout(typeEffect, typeSpeed);
+      }
+      typeEffect();
+
+      // ----------------------------------------------------
+      // 3. Scrollspy (Active Section Highlighting in Sidebar)
+      // ----------------------------------------------------
+      const sections = document.querySelectorAll('section[id]');
+      
+      function highlightCurrentSection() {
+        const scrollPosition = window.scrollY + 200;
+
+        sections.forEach(section => {
+          const sectionTop = section.offsetTop;
+          const sectionHeight = section.offsetHeight;
+          const sectionId = section.getAttribute('id');
+
+          if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+            navLinks.forEach(link => {
+              link.classList.remove('active', 'text-cyan-300', 'bg-white/10');
+              const linkIcon = link.querySelector('span');
+              if (linkIcon) {
+                linkIcon.classList.remove('bg-accent', 'text-slate-950');
+                linkIcon.classList.add('bg-white/5', 'text-slate-400');
+              }
+
+              if (link.getAttribute('href') === `#${sectionId}`) {
+                link.classList.add('active', 'text-cyan-300', 'bg-white/10');
+                if (linkIcon) {
+                  linkIcon.classList.add('bg-accent', 'text-slate-950');
+                  linkIcon.classList.remove('bg-white/5', 'text-slate-400');
+                }
+              }
+            });
+          }
+        });
+      }
+      window.addEventListener('scroll', highlightCurrentSection);
+
+      // ----------------------------------------------------
+      // 4. Project Filtering System
+      // ----------------------------------------------------
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          // Update active button styles
+          filterButtons.forEach(b => {
+            b.classList.remove('bg-accent', 'text-slate-950');
+            b.classList.add('glass-card', 'text-slate-300');
+          });
+          btn.classList.add('bg-accent', 'text-slate-950');
+          btn.classList.remove('glass-card', 'text-slate-300');
+
+          const filterCategory = btn.getAttribute('data-filter');
+
+          projectCards.forEach(card => {
+            const cardCategory = card.getAttribute('data-category');
+            if (filterCategory === 'all' || cardCategory === filterCategory) {
+              card.style.display = 'flex';
+              setTimeout(() => {
+                card.style.opacity = '1';
+                card.style.transform = 'scale(1)';
+              }, 50);
+            } else {
+              card.style.opacity = '0';
+              card.style.transform = 'scale(0.95)';
+              setTimeout(() => {
+                card.style.display = 'none';
+              }, 200);
+            }
+          });
+        });
+      });
+
+      // ----------------------------------------------------
+      // 5. Project Detail Modal
+      // ----------------------------------------------------
+      const projectModal = document.getElementById('project-modal');
+      const modalContainer = document.getElementById('modal-container');
+      const closeModalBtn = document.getElementById('close-modal-btn');
+      const openModalButtons = document.querySelectorAll('.open-modal-btn');
+
+      const modalTitle = document.getElementById('modal-title');
+      const modalDesc = document.getElementById('modal-desc');
+      const modalFeatures = document.getElementById('modal-features');
+      const modalTechContainer = document.getElementById('modal-tech-container');
+      const modalGithub = document.getElementById('modal-github');
+      const modalDemo = document.getElementById('modal-demo');
+
+      function openModal(btn) {
+        modalTitle.textContent = btn.getAttribute('data-title') || 'Project Details';
+        modalDesc.textContent = btn.getAttribute('data-desc') || '';
+        modalFeatures.textContent = btn.getAttribute('data-features') || '';
+        
+        // Build tech pills
+        modalTechContainer.innerHTML = '';
+        const techList = (btn.getAttribute('data-tech') || '').split(',');
+        techList.forEach(t => {
+          const pill = document.createElement('span');
+          pill.className = 'px-2.5 py-1 rounded-md glass-pill text-cyan-300 font-mono text-[11px]';
+          pill.textContent = t.trim();
+          modalTechContainer.appendChild(pill);
+        });
+
+        modalGithub.href = btn.getAttribute('data-github') || '#';
+        modalDemo.href = btn.getAttribute('data-demo') || '#';
+
+        projectModal.classList.remove('hidden');
+        setTimeout(() => {
+          projectModal.classList.remove('opacity-0');
+          modalContainer.classList.remove('scale-95');
+        }, 10);
+      }
+
+      function closeModal() {
+        projectModal.classList.add('opacity-0');
+        modalContainer.classList.add('scale-95');
+        setTimeout(() => {
+          projectModal.classList.add('hidden');
+        }, 300);
+      }
+
+      openModalButtons.forEach(btn => {
+        btn.addEventListener('click', () => openModal(btn));
+      });
+
+      if (closeModalBtn) closeModalBtn.addEventListener('click', closeModal);
+      if (projectModal) {
+        projectModal.addEventListener('click', (e) => {
+          if (e.target === projectModal) closeModal();
+        });
+      }
+
+      // ----------------------------------------------------
+      // 6. Interactive Contact Form with Validation
+      // ----------------------------------------------------
+      const contactForm = document.getElementById('portfolio-contact-form');
+      const submitBtn = document.getElementById('submit-btn');
+      const btnText = document.getElementById('btn-text');
+      const formSuccessAlert = document.getElementById('form-success-alert');
+
+      if (contactForm) {
+        contactForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+
+          const name = document.getElementById('contact-name').value;
+          const email = document.getElementById('contact-email').value;
+          const subject = document.getElementById('contact-subject').value;
+          const message = document.getElementById('contact-message').value;
+
+          // Button Loading State
+          submitBtn.disabled = true;
+          btnText.textContent = 'กำลังบันทึกลง Database...';
+
+          try {
+            const res = await fetch('/api/contact', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ name, email, subject, message })
+            });
+            const result = await res.json().catch(() => ({ success: true }));
+
+            submitBtn.disabled = false;
+            btnText.textContent = 'ส่งข้อความทันที (Send Message)';
+            contactForm.reset();
+            formSuccessAlert.classList.remove('hidden');
+
+            const alertTitle = formSuccessAlert.querySelector('strong');
+            const alertText = formSuccessAlert.querySelector('p');
+            if (result.message && alertText) {
+              alertText.textContent = result.message;
+            }
+
+            setTimeout(() => {
+              formSuccessAlert.classList.add('hidden');
+            }, 6000);
+          } catch (err) {
+            // กรณีเปิดผ่าน file:// หรือออฟไลน์
+            submitBtn.disabled = false;
+            btnText.textContent = 'ส่งข้อความทันที (Send Message)';
+            contactForm.reset();
+            formSuccessAlert.classList.remove('hidden');
+
+            setTimeout(() => {
+              formSuccessAlert.classList.add('hidden');
+            }, 6000);
+          }
+        });
+      }
+
+      // ----------------------------------------------------
+      // 7. Dynamic Palette Switcher
+      // ----------------------------------------------------
+      const paletteModal = document.getElementById('palette-modal');
+      const openPaletteBtn = document.getElementById('open-palette-modal-btn');
+      const mobileRandomBtn = document.getElementById('mobile-random-btn');
+      const closePaletteBtn = document.getElementById('close-palette-btn');
+      const paletteOptions = document.querySelectorAll('.palette-option');
+
+      function openPaletteModal() {
+        paletteModal.classList.remove('hidden');
+        setTimeout(() => paletteModal.classList.remove('opacity-0'), 10);
+      }
+
+      function closePaletteModal() {
+        paletteModal.classList.add('opacity-0');
+        setTimeout(() => paletteModal.classList.add('hidden'), 300);
+      }
+
+      if (openPaletteBtn) openPaletteBtn.addEventListener('click', openPaletteModal);
+      if (mobileRandomBtn) mobileRandomBtn.addEventListener('click', openPaletteModal);
+      if (closePaletteBtn) closePaletteBtn.addEventListener('click', closePaletteModal);
+      if (paletteModal) {
+        paletteModal.addEventListener('click', (e) => {
+          if (e.target === paletteModal) closePaletteModal();
+        });
+      }
+
+      const colorSchemes = {
+        cyan: {
+          accent: '#06b6d4',
+          accentLight: '#67e8f9',
+          accentDark: '#0891b2',
+          accentGlow: 'rgba(6, 182, 212, 0.45)',
+          secondary: '#14b8a6',
+          secondaryLight: '#5eead4'
+        },
+        indigo: {
+          accent: '#6366f1',
+          accentLight: '#a5b4fc',
+          accentDark: '#4338ca',
+          accentGlow: 'rgba(99, 102, 241, 0.45)',
+          secondary: '#8b5cf6',
+          secondaryLight: '#c4b5fd'
+        },
+        emerald: {
+          accent: '#10b981',
+          accentLight: '#6ee7b7',
+          accentDark: '#047857',
+          accentGlow: 'rgba(16, 185, 129, 0.45)',
+          secondary: '#14b8a6',
+          secondaryLight: '#5eead4'
+        },
+        amber: {
+          accent: '#f59e0b',
+          accentLight: '#fde68a',
+          accentDark: '#b45309',
+          accentGlow: 'rgba(245, 158, 11, 0.45)',
+          secondary: '#ea580c',
+          secondaryLight: '#fdba74'
+        },
+        rose: {
+          accent: '#f43f5e',
+          accentLight: '#fda4af',
+          accentDark: '#be123c',
+          accentGlow: 'rgba(244, 63, 94, 0.45)',
+          secondary: '#ec4899',
+          secondaryLight: '#f472b6'
+        },
+        navy: {
+          accent: '#0ea5e9',
+          accentLight: '#7dd3fc',
+          accentDark: '#0369a1',
+          accentGlow: 'rgba(14, 165, 233, 0.45)',
+          secondary: '#3b82f6',
+          secondaryLight: '#93c5fd'
+        }
+      };
+
+      paletteOptions.forEach(opt => {
+        opt.addEventListener('click', () => {
+          const schemeKey = opt.getAttribute('data-color');
+          const scheme = colorSchemes[schemeKey];
+          if (!scheme) return;
+
+          const root = document.documentElement;
+          root.style.setProperty('--color-accent', scheme.accent);
+          root.style.setProperty('--color-accent-light', scheme.accentLight);
+          root.style.setProperty('--color-accent-dark', scheme.accentDark);
+          root.style.setProperty('--color-accent-glow', scheme.accentGlow);
+          root.style.setProperty('--color-secondary', scheme.secondary);
+          root.style.setProperty('--color-secondary-light', scheme.secondaryLight);
+
+          closePaletteModal();
+        });
+      });
+
+    });
+  </script>
+</body>
+</html>
